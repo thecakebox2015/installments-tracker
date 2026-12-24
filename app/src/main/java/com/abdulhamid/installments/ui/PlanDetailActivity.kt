@@ -78,7 +78,7 @@ class PlanDetailActivity : AppCompatActivity() {
         findViewById<TextView>(R.id.tvBalance).text = Fmt.money(plan.remainingTotal)
         val remainingCount = plan.installments.count { !it.isPaid }
         findViewById<TextView>(R.id.tvInstallmentsMeta).text =
-            Fmt.ar(remainingCount) + " أقساط × " + Fmt.amount(plan.monthly)
+            Fmt.ar(remainingCount) + " أقساط × " + Fmt.amount(plan.monthly) + " · " + Fmt.cadence(plan.freqMonths)
         findViewById<TextView>(R.id.tvPaidOf).text =
             Fmt.ar(plan.paidCount) + " من " + Fmt.ar(plan.installments.size) + " مدفوع"
 

@@ -50,6 +50,12 @@ object Fmt {
         else -> ar(n) + " " + many
     }
 
+    fun cadence(freq: Int): String = when (freq) {
+        1 -> "كل شهر"
+        2 -> "كل شهرين"
+        else -> "كل " + ar(freq) + " شهور"
+    }
+
     fun leadLabel(days: Int): String = when (days) {
         1 -> "يوم"
         2 -> "يومين"

@@ -16,6 +16,7 @@ import com.abdulhamid.installments.data.Plan
 import com.abdulhamid.installments.data.Store
 import com.abdulhamid.installments.util.Fmt
 import com.abdulhamid.installments.util.Reminders
+import com.google.android.material.button.MaterialButtonToggleGroup
 import java.time.LocalDate
 
 class AddPlanActivity : AppCompatActivity() {
@@ -28,9 +29,13 @@ class AddPlanActivity : AppCompatActivity() {
     private lateinit var tvLead: TextView
     private lateinit var tvStripRight: TextView
     private lateinit var tvStripLeft: TextView
+    private lateinit var tvFreqValue: TextView
+    private lateinit var segFreq: MaterialButtonToggleGroup
 
     private var firstDue: LocalDate = LocalDate.now().withDayOfMonth(1).plusMonths(1)
     private var leadDays: Int = 7
+    private var freqMonths: Int = 1
+    private var settingFreq = false
     private var monthsEdited = false
     private var writingMonths = false
 
@@ -46,9 +51,26 @@ class AddPlanActivity : AppCompatActivity() {
         tvLead = findViewById(R.id.tvLeadValue)
         tvStripRight = findViewById(R.id.tvStripRight)
         tvStripLeft = findViewById(R.id.tvStripLeft)
+        tvFreqValue = findViewById(R.id.tvFreqValue)
+        segFreq = findViewById(R.id.segFreq)
 
         leadDays = Store.leadDays(this)
         tvLead.text = Fmt.leadLabel(leadDays)
+
+        segFreq.check(R.id.segFreq1)
+        segFreq.addOnButtonCheckedListener { _, checkedId, isChecked ->
+            if (isChecked && !settingFreq) {
+                freqMonths = when (checkedId) {
+                    R.id.segFreq1 -> 1
+                    R.id.segFreq2 -> 2
+                    R.id.segFreq3 -> 3
+                    else -> 6
+                }
+                tvFreqValue.text = Fmt.cadence(freqMonths)
+                updateStrip()
+            }
+        }
+        findViewById<View>(R.id.btnOtherFreq).setOnClickListener { askOtherFreq() }
 
         findViewById<ImageButton>(R.id.btnBack).setOnClickListener { finish() }
         findViewById<View>(R.id.rowFirstDue).setOnClickListener { pickDate() }
@@ -81,7 +103,7 @@ class AddPlanActivity : AppCompatActivity() {
         val total = Fmt.parse(etTotal.text.toString())
         val monthly = Fmt.parse(etMonthly.text.toString())
         if (total > 0.0 && monthly > 0.0) {
-            val m = Math.round(total / monthly).toInt().coerceAtLeast(1)
+            val m = Math.ceil(total / monthly).toInt().coerceAtLeast(1)
             if (etMonths.text.toString() != m.toString()) {
                 writingMonths = true
                 etMonths.setText(m.toString())
@@ -96,12 +118,38 @@ class AddPlanActivity : AppCompatActivity() {
     private fun updateStrip() {
         val monthly = Fmt.parse(etMonthly.text.toString())
         val months = monthsValue()
-        tvStripRight.text = Fmt.amount(monthly) + " × " + Fmt.ar(months) + " شهر"
+        tvStripRight.text = Fmt.amount(monthly) + " · " + Fmt.cadence(freqMonths) + " × " + Fmt.ar(months) + " قسط"
         tvStripLeft.text = if (months > 0)
-            "آخر قسط " + Fmt.date(firstDue.plusMonths((months - 1).toLong()))
+            "آخر قسط " + Fmt.date(firstDue.plusMonths(((months - 1).toLong()) * freqMonths))
         else
             "آخر قسط —"
         tvFirstDue.text = Fmt.date(firstDue)
+    }
+
+    private fun askOtherFreq() {
+        val box = android.widget.FrameLayout(this)
+        val edit = EditText(this)
+        edit.inputType = android.text.InputType.TYPE_CLASS_NUMBER
+        edit.hint = "عدد الشهور"
+        val pad = (20 * resources.displayMetrics.density).toInt()
+        box.setPadding(pad, pad / 2, pad, pad / 2)
+        box.addView(edit)
+        AlertDialog.Builder(this)
+            .setTitle("كل كام شهر؟")
+            .setView(box)
+            .setPositiveButton("حفظ") { _, _ ->
+                val v = edit.text.toString().trim().toIntOrNull() ?: 0
+                if (v >= 1 && v <= 60) {
+                    freqMonths = v
+                    settingFreq = true
+                    segFreq.clearChecked()
+                    settingFreq = false
+                    tvFreqValue.text = Fmt.cadence(freqMonths)
+                    updateStrip()
+                }
+            }
+            .setNegativeButton("إلغاء", null)
+            .show()
     }
 
     private fun pickDate() {
@@ -159,6 +207,7 @@ class AddPlanActivity : AppCompatActivity() {
             monthly = monthly,
             months = months,
             firstDue = firstDue,
+            freqMonths = freqMonths,
             leadDays = leadDays
         )
         plan.rebuild()

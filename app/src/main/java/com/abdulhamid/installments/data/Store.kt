@@ -28,6 +28,7 @@ object Store {
                     monthly = o.optDouble("monthly", 0.0),
                     months = o.optInt("months", 0),
                     firstDue = LocalDate.parse(o.optString("firstDue", LocalDate.now().toString())),
+                    freqMonths = o.optInt("freqMonths", 1),
                     leadDays = o.optInt("leadDays", 7)
                 )
                 val ia = o.optJSONArray("installments") ?: JSONArray()
@@ -60,6 +61,7 @@ object Store {
             o.put("monthly", p.monthly)
             o.put("months", p.months)
             o.put("firstDue", p.firstDue.toString())
+            o.put("freqMonths", p.freqMonths)
             o.put("leadDays", p.leadDays)
             val ia = JSONArray()
             for (i in p.installments) {

@@ -21,6 +21,7 @@ data class Plan(
     var monthly: Double = 0.0,
     var months: Int = 0,
     var firstDue: LocalDate = LocalDate.now(),
+    var freqMonths: Int = 1,
     var leadDays: Int = 7,
     var installments: MutableList<Installment> = mutableListOf()
 ) {
@@ -47,7 +48,7 @@ data class Plan(
                 val rest = total - monthly * (months - 1)
                 if (rest > 0.0) due = rest
             }
-            val date = firstDue.plusMonths(i.toLong())
+            val date = firstDue.plusMonths(i.toLong() * freqMonths)
             val previous = old.getOrNull(i)
             if (previous != null && previous.dueDate == date && previous.amount == due) {
                 fresh.add(previous)
