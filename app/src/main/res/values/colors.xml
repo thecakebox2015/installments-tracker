@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F2EC</color>
+    <color name="card">#FFFFFF</color>
+    <color name="green">#0E6C5C</color>
+    <color name="green_dark">#0B4A40</color>
+    <color name="mint">#E3EDE8</color>
+    <color name="text">#15201E</color>
+    <color name="text2">#6E7873</color>
+    <color name="chip_gray">#E8E6DE</color>
+    <color name="divider">#E6E4DC</color>
+    <color name="track">#E8E6DE</color>
+    <color name="on_green_soft">#CFE3DD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="hint">#9AA29D</color>
+</resources>
