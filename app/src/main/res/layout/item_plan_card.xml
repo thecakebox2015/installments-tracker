@@ -31,7 +31,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="@font/cairo_bold"
+                android:fontFamily="sans-serif-medium"
                 android:text=""
                 android:textColor="@color/text"
                 android:textSize="17sp" />
@@ -41,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:background="@drawable/bg_chip_gray"
-                android:fontFamily="@font/cairo_semibold"
+                android:fontFamily="sans-serif-medium"
                 android:paddingStart="12dp"
                 android:paddingEnd="12dp"
                 android:paddingTop="5dp"
@@ -63,7 +63,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="@font/cairo_regular"
+                android:fontFamily="sans-serif"
                 android:text=""
                 android:textColor="@color/text2"
                 android:textSize="13sp" />
@@ -72,7 +72,7 @@
                 android:id="@+id/tvRemaining"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/cairo_regular"
+                android:fontFamily="sans-serif"
                 android:text=""
                 android:textColor="@color/text2"
                 android:textSize="13sp" />

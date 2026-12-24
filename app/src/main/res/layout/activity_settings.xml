@@ -34,7 +34,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="@font/cairo_bold"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:text="الإعدادات"
                 android:textColor="@color/text"
@@ -50,7 +50,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
             android:layout_marginEnd="6dp"
-            android:fontFamily="@font/cairo_regular"
+            android:fontFamily="sans-serif"
             android:text="التذكير"
             android:textColor="@color/text2"
             android:textSize="13sp" />
@@ -80,7 +80,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:fontFamily="@font/cairo_semibold"
+                        android:fontFamily="sans-serif-medium"
                         android:text="تذكير قبل القسط"
                         android:textColor="@color/text"
                         android:textSize="15sp" />
@@ -101,7 +101,7 @@
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="يوم"
                             android:textColor="@color/seg_text"
                             android:textSize="14sp"
@@ -115,7 +115,7 @@
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="٣ أيام"
                             android:textColor="@color/seg_text"
                             android:textSize="14sp"
@@ -129,7 +129,7 @@
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="1"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="٧ أيام"
                             android:textColor="@color/seg_text"
                             android:textSize="14sp"
@@ -163,7 +163,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="تذكير يوم القسط"
                             android:textColor="@color/text"
                             android:textSize="15sp" />
@@ -171,7 +171,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_regular"
+                            android:fontFamily="sans-serif"
                             android:text="الصباح يوم الاستحقاق"
                             android:textColor="@color/text2"
                             android:textSize="12sp" />
@@ -202,7 +202,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:fontFamily="@font/cairo_semibold"
+                        android:fontFamily="sans-serif-medium"
                         android:text="وقت التذكير"
                         android:textColor="@color/text"
                         android:textSize="15sp" />
@@ -211,7 +211,7 @@
                         android:id="@+id/tvTime"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:fontFamily="@font/cairo_regular"
+                        android:fontFamily="sans-serif"
                         android:text=""
                         android:textColor="@color/text2"
                         android:textSize="14sp" />
@@ -232,7 +232,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="22dp"
             android:layout_marginEnd="6dp"
-            android:fontFamily="@font/cairo_regular"
+            android:fontFamily="sans-serif"
             android:text="بياناتك"
             android:textColor="@color/text2"
             android:textSize="13sp" />
@@ -269,7 +269,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="كل البيانات على تليفونك"
                             android:textColor="@color/text"
                             android:textSize="15sp" />
@@ -277,7 +277,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_regular"
+                            android:fontFamily="sans-serif"
                             android:text="مفيش حساب ومفيش نسخ على الإنترنت"
                             android:textColor="@color/text2"
                             android:textSize="12sp" />
@@ -316,7 +316,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_semibold"
+                            android:fontFamily="sans-serif-medium"
                             android:text="امسح كل البيانات"
                             android:textColor="@color/text"
                             android:textSize="15sp" />
@@ -324,7 +324,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="@font/cairo_regular"
+                            android:fontFamily="sans-serif"
                             android:text="يمسح كل الخطط من التليفون"
                             android:textColor="@color/text2"
                             android:textSize="12sp" />
@@ -346,7 +346,7 @@
             android:layout_marginTop="24dp"
             android:layout_marginStart="10dp"
             android:layout_marginEnd="10dp"
-            android:fontFamily="@font/cairo_regular"
+            android:fontFamily="sans-serif"
             android:gravity="center"
             android:text="مفيش حساب ومفيش سيرفر. كل خططك محفوظة على التليفون بس، ومحدش بيشوفها غيرك."
             android:textColor="@color/text2"
@@ -357,7 +357,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
-            android:fontFamily="@font/cairo_regular"
+            android:fontFamily="sans-serif"
             android:gravity="center"
             android:text="أقساطي · النسخة ١.٠"
             android:textColor="@color/text2"

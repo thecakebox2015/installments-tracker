@@ -43,8 +43,15 @@ class HomeActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        render()
-        Reminders.rescheduleAll(this)
+        try {
+            render()
+        } catch (e: Throwable) {
+            // never let a data problem take the app down on launch
+        }
+        try {
+            Reminders.rescheduleAll(this)
+        } catch (e: Throwable) {
+        }
     }
 
     private fun render() {

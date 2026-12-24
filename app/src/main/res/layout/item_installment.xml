@@ -23,7 +23,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="14dp"
         android:layout_weight="1"
-        android:fontFamily="@font/cairo_bold"
+        android:fontFamily="sans-serif-medium"
         android:text=""
         android:textColor="@color/green"
         android:textSize="14sp" />
@@ -34,7 +34,7 @@
         android:layout_height="wrap_content"
         android:layout_marginEnd="10dp"
         android:background="@drawable/bg_chip_gray"
-        android:fontFamily="@font/cairo_regular"
+        android:fontFamily="sans-serif"
         android:paddingStart="10dp"
         android:paddingEnd="10dp"
         android:paddingTop="4dp"
@@ -48,7 +48,7 @@
         android:id="@+id/tvAmount"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:fontFamily="@font/cairo_regular"
+        android:fontFamily="sans-serif"
         android:text=""
         android:textColor="@color/text2"
         android:textSize="13sp" />

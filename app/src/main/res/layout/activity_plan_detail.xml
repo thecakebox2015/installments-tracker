@@ -34,7 +34,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="@font/cairo_regular"
+                android:fontFamily="sans-serif"
                 android:gravity="center"
                 android:text="الخطة"
                 android:textColor="@color/text2"
@@ -45,7 +45,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="40dp"
                 android:background="?android:attr/selectableItemBackground"
-                android:fontFamily="@font/cairo_semibold"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:paddingStart="6dp"
                 android:paddingEnd="6dp"
@@ -59,7 +59,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:fontFamily="@font/cairo_bold"
+            android:fontFamily="sans-serif-medium"
             android:gravity="center"
             android:text=""
             android:textColor="@color/text"
@@ -70,7 +70,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:fontFamily="@font/cairo_regular"
+            android:fontFamily="sans-serif"
             android:gravity="center"
             android:text=""
             android:textColor="@color/text2"
@@ -96,7 +96,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:fontFamily="@font/cairo_regular"
+                    android:fontFamily="sans-serif"
                     android:text="فاضل عليك"
                     android:textColor="@color/text2"
                     android:textSize="13sp" />
@@ -111,7 +111,7 @@
                         android:id="@+id/tvBalance"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:fontFamily="@font/cairo_extrabold"
+                        android:fontFamily="sans-serif-black"
                         android:text="0"
                         android:textColor="@color/text"
                         android:textSize="34sp" />
@@ -120,7 +120,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="6dp"
-                        android:fontFamily="@font/cairo_regular"
+                        android:fontFamily="sans-serif"
                         android:text="ج.م"
                         android:textColor="@color/text2"
                         android:textSize="15sp" />
@@ -138,7 +138,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:fontFamily="@font/cairo_regular"
+                        android:fontFamily="sans-serif"
                         android:text=""
                         android:textColor="@color/text2"
                         android:textSize="13sp" />
@@ -147,7 +147,7 @@
                         android:id="@+id/tvPaidOf"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:fontFamily="@font/cairo_regular"
+                        android:fontFamily="sans-serif"
                         android:text=""
                         android:textColor="@color/text2"
                         android:textSize="13sp" />
@@ -171,7 +171,7 @@
                 android:id="@+id/tvNextLabel"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/cairo_semibold"
+                android:fontFamily="sans-serif-medium"
                 android:text=""
                 android:textColor="@color/green"
                 android:textSize="13sp" />
@@ -188,7 +188,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:fontFamily="@font/cairo_bold"
+                    android:fontFamily="sans-serif-medium"
                     android:text=""
                     android:textColor="@color/text"
                     android:textSize="18sp" />
@@ -197,7 +197,7 @@
                     android:id="@+id/tvNextAmount"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:fontFamily="@font/cairo_semibold"
+                    android:fontFamily="sans-serif-medium"
                     android:text=""
                     android:textColor="@color/text"
                     android:textSize="14sp" />
@@ -217,7 +217,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:background="?android:attr/selectableItemBackground"
-                android:fontFamily="@font/cairo_semibold"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:paddingTop="8dp"
                 android:paddingBottom="8dp"
@@ -239,7 +239,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/cairo_bold"
+                android:fontFamily="sans-serif-medium"
                 android:text="خلصت الخطة 🎉"
                 android:textColor="@color/green"
                 android:textSize="16sp" />
@@ -248,7 +248,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:fontFamily="@font/cairo_regular"
+                android:fontFamily="sans-serif"
                 android:text="كل الأقساط مدفوعة."
                 android:textColor="@color/text2"
                 android:textSize="13sp" />
@@ -265,7 +265,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:fontFamily="@font/cairo_bold"
+                android:fontFamily="sans-serif-medium"
                 android:text="الأقساط"
                 android:textColor="@color/text"
                 android:textSize="18sp" />
@@ -274,7 +274,7 @@
                 android:id="@+id/tvListMeta"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/cairo_regular"
+                android:fontFamily="sans-serif"
                 android:text=""
                 android:textColor="@color/text2"
                 android:textSize="13sp" />
